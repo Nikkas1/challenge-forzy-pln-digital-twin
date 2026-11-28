@@ -21,4 +21,3 @@
 ├── sprint1_pln_corpus.ipynb                    # Sprint 1: pré-processamento e padronização do corpus
 ├── sprint2_pln_consulta.ipynb                  # Sprint 2: busca semântica (FAISS) e NLG de alertas
 ├── Sprint3_PLN_RAG_comentado.ipynb             # Sprint 3: assistente RAG (LangGraph + OpenAI) comentado
-└── evidencias/                                 # Capturas de tela dos outputs e gráficos gerados
